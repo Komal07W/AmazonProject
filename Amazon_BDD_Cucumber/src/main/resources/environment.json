@@ -1,0 +1,27 @@
+{
+	"activeEnv" : "QA" ,
+	
+	"environments" :
+	{
+		"QA" :
+		{
+			"baseURL" : "https://www.amazon.in/" ,
+			"userName" : "test@gmail.com" ,
+			"password" : "23589478"
+		},
+		
+		"Stage" :
+		{
+			"baseURL" : "https://www.amazon.in/" ,
+			"userName" : "test@gmail.com" ,
+			"password" : "23589478"
+		},
+		
+		"Prod" :
+		{
+			"baseURL" : "https://www.amazon.in/" ,
+			"userName" : "test@gmail.com" ,
+			"password" : "23589478"
+		}
+	}
+}

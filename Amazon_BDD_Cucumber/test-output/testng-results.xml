@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-24T14:48:06 IST" name="Default suite" finished-at="2025-07-24T15:06:37 IST" duration-ms="1111067">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-07-24T14:48:06 IST" name="Default test" finished-at="2025-07-24T15:06:37 IST" duration-ms="1111067">
+      <class name="runners.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:48:06 IST" name="setUpClass" finished-at="2025-07-24T14:48:06 IST" duration-ms="409" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@32029cd]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:48:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:48:17 IST" duration-ms="10828" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify the Home Page is loaded"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:48:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:48:47 IST" duration-ms="30412" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Search for a Product"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:48:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:49:18 IST" duration-ms="30729" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Clear the Search field"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:49:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:49:56 IST" duration-ms="37998" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Search Dropdown"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:49:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:50:27 IST" duration-ms="30676" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify navigate through All Menu Options"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:50:27 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:50:57 IST" duration-ms="30266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Home Page Slider"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:50:57 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:51:18 IST" duration-ms="21051" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify click on Help link in Footer"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:51:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:51:39 IST" duration-ms="20850" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Cart Icon"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:51:39 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:52:55 IST" duration-ms="75859" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify that Application is supported any language"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:52:55 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:53:43 IST" duration-ms="47935" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify sort dropdown is clickable and options are visible"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:53:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:54:30 IST" duration-ms="47610" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sort products by Price: Low to High"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:54:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:55:49 IST" duration-ms="78362" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sort products by Price: High to Low"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:55:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:56:47 IST" duration-ms="58326" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sort products by Best Sellers"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:56:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:57:44 IST" duration-ms="56652" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Filter products by color"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:57:44 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:58:12 IST" duration-ms="28747" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Filter products by price range"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:58:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:58:47 IST" duration-ms="34809" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify that User should click on targeted Product from Search results"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:58:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T14:59:35 IST" duration-ms="48192" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify add Product to Cart"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T14:59:35 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T15:00:20 IST" duration-ms="44910" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Add product to wishlist without login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T15:00:20 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T15:01:25 IST" duration-ms="64833" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Cart Page is loaded"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T15:01:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T15:02:46 IST" duration-ms="80345" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Increase product quantity in cart"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T15:02:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T15:04:09 IST" duration-ms="83804" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Decrease product quantity in cart"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T15:04:09 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T15:05:18 IST" duration-ms="68922" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify Save a product for Later"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T15:05:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-24T15:06:37 IST" duration-ms="78397" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Move product back to Cart"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""Verify Amazon Application""]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@6dd7b5a3]" started-at="2025-07-24T15:06:37 IST" name="tearDownClass" finished-at="2025-07-24T15:06:37 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runners.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
